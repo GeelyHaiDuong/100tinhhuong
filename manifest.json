@@ -1,0 +1,25 @@
+{
+  "name": "Tra Cứu 100 Tình Huống Video Call",
+  "short_name": "100 Tình Huống",
+  "description": "Tra cứu nhanh 100 tình huống và hình ảnh hướng dẫn khi kiểm tra Video Call",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
